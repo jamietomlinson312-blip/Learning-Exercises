@@ -44,8 +44,63 @@ name, age, city, hobby = "John Doe", int(30), "London", "Pianist" # Storing info
 print(f'My name is {name}, I am {age}, I come from {city} and I am a {hobby}')
 
 # Variable types
+
 # Strings
-# Declared using single '' or double "" quotes:
-name = 'John' 
-name = "Doe"
+
+# Declared using single ''  double "" or triple ''' quotes:
+name1 = 'John' 
+name2 = "Doe"
+name3 = ''' multi
+line 
+string'''
+
+name1[2] # string are arrays of characters - accessing characters of a string using indexing (zero-indexed)
+
+for char in name1: # looping through the string 'John' and printing each character
+    print(char)
+
+len(name1) # function to return the length of a string
+print(len(name1))
+
+if "oh" in name1: # checking if a substring is present in name1
+    print("is present")
+else:
+    print("is not present")
+
+slice = name3[5:10] # string slicing - creates new string with characters from 5 up to not including 10
+slice = name3[:5] # slicing from first character up to not including index 5
+slice = name3[-4:-1] # negative values start from the end of the string
+print(slice)
+
+# Some string methods
+
+a = "hello" 
+print(a.upper()) # convert to uppercase
+b = "hello.  "
+print(b.strip()) # remove whitespace at both ends
+c = "hello world"
+print(c.replace("h", "j")) # replace a string with another string
+d = "a multi word string"
+print(d.split()) # splits using whitespace as default separator, or specify the separator as an argument 
+e, f = "combine", "strings"
+
+# string concatenation
+
+concat = e + f # joins the two strings, with no space - add space using + " " 
+print(concat)
+
+# f-strings, a way to combine strings and numbers
+
+number = 40
+text = "The number is"
+
+fString = f'{text} {number}' # placeholders contain the variables
+print(fString)
+fString = f'{text} {number:.2f}' # using modifier to return number variable to 2 decimal places
+print(fString)
+
+# Escape characters using backslash \ , e.g \n for a newline
+
+
+
 
