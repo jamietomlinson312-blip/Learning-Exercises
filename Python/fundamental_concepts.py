@@ -1,4 +1,10 @@
 # A space for learning and practicing some basic Python concepts
+
+# Examples of legal and illegal variable names
+
+# myvar, my_var, _my_var, myVar, MYVAR, myvar2 - All legal variable names
+# 2myvar, my-var, my var - All illegal variable names
+
 import typing
 
 a = 10
@@ -19,3 +25,27 @@ elif ferrari < ford:
     print("ferrari cheaper than ford")
 else:
     print("variables have the same value")
+
+# Assigning multiple variables
+
+x,y,z = "var1", "var2", "var3" # comma-separated, assigns in the same order
+x=y=z = "var1" # assigning same value to three variables
+
+# Unpacking a collection
+
+fruits = ["apple", "orange", "pear"] # list of values, unpacked into a,b,c variables
+a,b,c = fruits
+print(a) # Outputs "apple"
+
+# Personal information card: practicing the use of variables and outputting data
+
+name, age, city, hobby = "John Doe", int(30), "London", "Pianist" # Storing information in variables
+# Output using print statement and f-string:
+print(f'My name is {name}, I am {age}, I come from {city} and I am a {hobby}')
+
+# Variable types
+# Strings
+# Declared using single '' or double "" quotes:
+name = 'John' 
+name = "Doe"
+
