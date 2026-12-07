@@ -43,9 +43,9 @@ name, age, city, hobby = "John Doe", int(30), "London", "Pianist" # Storing info
 # Output using print statement and f-string:
 print(f'My name is {name}, I am {age}, I come from {city} and I am a {hobby}')
 
-# Variable types
+# Data types
 
-# Strings
+# STRINGS
 
 # Declared using single ''  double "" or triple ''' quotes:
 name1 = 'John' 
@@ -100,6 +100,57 @@ fString = f'{text} {number:.2f}' # using modifier to return number variable to 2
 print(fString)
 
 # Escape characters using backslash \ , e.g \n for a newline
+
+# BOOLEANS
+
+True # or 
+False
+
+# can be assigned to variables
+
+isTrue = True
+isFalse = False
+
+x = 5
+y = 10
+is_greater = x > y # evaluates to False
+is_equal = x == y # evaluates to False
+
+# logical operators
+
+# and - returns True if both operands are True, else returns False
+resultAnd = x > 3 and y == 10 # evaluates to True
+
+# or - returns True if one operand is True, else returns False
+resultOr = x > 3 or y > 20 # evaluates to True 
+
+# not - returns the opposite boolean value
+resultNot = not x ==5 # evaluates to False
+
+# conditional statements
+
+if x > y:
+    print("x is greater") # code block only runs if conditional statement returns True - indentation defines scope in the code
+elif x < y:
+    print("x is less than")
+else:
+    print("x is equal to y")
+
+# zero, empty strings, None and empty collections are treated as False
+
+# boolean functions
+
+def is_even(number):
+    return number % 2 == 0 # takes a number and returns True if it is even (e.g %2 == 0)
+result = is_even(6) # evaluates to True
+
+bool()
+bool("String")
+bool(50) # returns True
+bool("") # returns False
+
+
+
 
 
 
