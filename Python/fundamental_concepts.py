@@ -149,9 +149,76 @@ bool("String")
 bool(50) # returns True
 bool("") # returns False
 
+# Arithmetic operators
 
+# + (addition)
+# - (subtraction)
+# * (multiplication)
+# / (float division)
+# // (integer division)
+# % (modulus)
+# ** (exponentiation)
 
+# Assignment operators
 
+# = (assignment)
+# += (add to and assign)
+# -= (subtract and assign)
+# *= (multiply and assign)
+# /= (float divide and assign)
+# //= (floor divide and assign)
+# %= (modulus and assign)
+# **= (exponential and assign)
 
+# Membership operators
 
+# in - True if value found in a sequence
+# not in - True if value is not found in a sequence
 
+myList = [1,2,3,4]
+notIn = 5 not in myList # evaluates to True
+isIn = 1 in myList # evaluates to True
+
+# Identity operators
+
+# is - True if variables reference the same object
+# is not - True if variables reference different objects
+
+a = b = [1,2,3,4] 
+a is b # evaluates to True
+
+a = [1,2,3,4]
+b = [1,2,3,4]
+a is b # evaluates to False, even though two lists have identical values they are different objects
+
+s = 5
+f = s << 3 
+
+# Bitwise operators
+
+# & - bitwise AND
+# | - bitwise OR
+# ^ - exclusive OR
+# ~ - bitwise NOT
+# << - zero fill left shift
+# >> - signed right shift
+
+# LISTS - mutable, ordered sequences
+
+myList = [1,2,3,4] # created using square brackets []
+myList[0] # access first element (1) - lists are zero-indexed
+myList[-1] # access last element 
+
+# some list methods
+
+myList.append(5) # adds 5 to the end of the list
+myList.insert(0, 10) # inserts 10 at the specified index (0)
+myList.remove(3) # removes the specified item (3)
+myList.pop() # remove last element, or pass an argument to remove that specified value
+myList.clear() # empties the list
+myList[:3] # slices list from index 0 up to but not including 3
+newList = myList[:] # makes a copy of myList and assigns to newList
+
+# list operations
+# concatenate using + (combine two or more lists)
+# * - repitition 
