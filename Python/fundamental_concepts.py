@@ -222,3 +222,72 @@ newList = myList[:] # makes a copy of myList and assigns to newList
 # list operations
 # concatenate using + (combine two or more lists)
 # * - repitition 
+
+# TUPLES
+
+# Tuples are ordered and immutable collection data type (cannot change its content), unlike lists
+myTuple = (1,2,3,4) # create tuples with or without parentheses
+myTuple = 1,2,3,4
+oneItem = (1,) # need a comma after the item to create a tuple with one item
+empty = () # empty tuple
+myTuple[0] # access elements (zero-indexed)
+
+# Tuple unpacking
+a,b,c,d = myTuple # unpacking contents of myTuple into a,b,c,d variables
+
+# iterating over a tuple with a 'for' loop
+for e in myTuple:
+    print(e) # loops through the tuple and prints each element
+
+if 5 in myTuple:
+    print("5 is in myTuple") # using membership operator to check if 5 is in the tuple
+else:
+    print("5 is not present")
+
+# concatenation
+newTuple = myTuple + oneItem # join two or more tuples together into a new tuple
+print(newTuple) # outputs (1,2,3,4,1)
+
+# slicing
+slicedTuple = myTuple[:2] # create a new tuple from elements of myTuple
+print(slicedTuple) # outputs (1,2)
+
+# Tuple methods
+
+# limited methods due to their immutability
+myTuple.count(1)  # returns the number of times a specified value appears
+myTuple.index(1) # returns the index of the first occurence of a specified value
+
+# tuples typically used when you have a collection of items that should not change during program execution
+# commonly used when function returns multiple values
+def coordinates():
+    return(1,2)
+x,y = coordinates()
+# x = 1 y = 2
+
+# SETS
+
+# Sets are unordered
+# Set items are unchangeable, but you can add or remove new items
+
+mySet = {"a","b","c","d"} # created using curly brackets
+mySet.remove("a") # removes item, raises error if not present
+mySet.discard("a") # removes item but doesn't raise an error if not present
+mySet.add("e")  # adds "e" to the set
+
+if "e" in mySet:
+    print("e is in the set") # can use membership operators on sets
+
+# set operations
+
+# union() (or | ) and update() joins all items from both sets
+# intersection() (or & ) keeps only the duplicates 
+# difference() (or - ) keeps the items from the first set that are not in the other set(s)
+# symmetric_difference() (or ^ ) keeps all items except the duplicates
+# joining a set with a list or tuple results in a set
+# using & operator only allows you to join sets with sets (unlike using intersection())
+
+# frozen sets - immutable version of a set
+frozenSet = frozenset({1,2,3,4}) # creates an immutable, frozen set
+
+# frozen sets support all non-mutating operations of sets 
