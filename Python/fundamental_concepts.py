@@ -291,3 +291,43 @@ if "e" in mySet:
 frozenSet = frozenset({1,2,3,4}) # creates an immutable, frozen set
 
 # frozen sets support all non-mutating operations of sets 
+
+# DICTIONARIES
+
+# Data stored and retrieved in key-value pairs
+
+myDict = {} # create empty dictionary
+myDict = {"name": "John", "age": 30, "city": "New York"} # dictionary with initial values
+myDict["age"] # accessing the "age" key
+
+# accessing items
+
+myDict.get("age") # accessing using the .get method - returns None if not present, or can set a default value to return
+myDict.keys() # returns a list of all the keys in the dictionary
+myDict.values() # returns a list of all the values in the dictionary
+myDict.items() # returns a list of tuples, containing each key-value pair
+# check if key exists using 'in' keyword
+
+# change items using myDict["New value"] = 10 or update() method, with dictionary or iterable object as argument
+
+# remove items
+
+myDict.pop("age") # removes specified key name
+myDict.popitem() # removes the last inserted item 
+del myDict["age"] # removes item with specified key name
+myDict.clear() # empties the dictionary
+
+# looping through a dictionary
+
+for x in myDict: # loops through and returns the KEYS
+    print(x)
+for x in myDict.values(): # returns the VALUES
+    print(x)
+for x,y in myDict.items(): # returns the key-value pairs as a tuple
+    print(x,y) 
+
+# copy a dictionary using myDict.copy() or newDict = dict(myDict)
+
+# dictionaries can contain nested dictionaries
+# access nested items using myDict["key1"]["innerKey"] etc.
+# loop through nested dictionaries with nested for loops
