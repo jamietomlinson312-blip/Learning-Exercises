@@ -23,4 +23,23 @@ def wordCounter(string):
     for val, key in sortedList:
         print(f"Word: {key} .... Frequency: {val}") # looping through sortedList and outputting results using f-string
     
-wordCounter(sampleString1)
+#wordCounter(sampleString1)
+
+# using file handling
+
+def wordCounterFile(textFile):
+    a,b,c,d = punctuation 
+    counts = {} 
+    with open(textFile, "r") as fhand: # opens textFile in to read and parses each line of text using a for loop
+        for line in fhand:
+            words = line.replace(a, "").replace(b, "").replace(c, "").replace(d, "") 
+            words = words.strip().lower().split() 
+            for word in words: 
+                counts[word] = counts.get(word, 0) + 1 # adds words from each line into the dictionary
+        wordList = ([(v,k) for k,v in counts.items()]) 
+        sortedList = sorted(wordList, reverse=True) 
+        for val, key in sortedList[:10]: # list slicing to output the top 10 occurring words
+            print(f"Word: {key} .... Frequency: {val}") 
+
+wordCounterFile("sample_data.txt")
+
