@@ -314,7 +314,7 @@ myDict.items() # returns a list of tuples, containing each key-value pair
 
 myDict.pop("age") # removes specified key name
 myDict.popitem() # removes the last inserted item 
-del myDict["age"] # removes item with specified key name
+# del myDict["age"] removes item with specified key name
 myDict.clear() # empties the dictionary
 
 # looping through a dictionary
@@ -331,3 +331,28 @@ for x,y in myDict.items(): # returns the key-value pairs as a tuple
 # dictionaries can contain nested dictionaries
 # access nested items using myDict["key1"]["innerKey"] etc.
 # loop through nested dictionaries with nested for loops
+
+# FUNCTIONS
+
+# defined using def keyword
+def greet(name):
+    print(f'Hello, {name}') # greet function takes one parameter (name) and outputs using an f-string
+
+greet("John") # calling the 'greet' function and passing an argument
+# greet("John", "Smith")  error- need to pass the correct number of arguments
+
+# *args - arbitrary arguments if number of arguments is unknown
+
+def myFunction(*names):
+    print(names)
+myFunction("John")
+myFunction("John", "Smith") # both function calls work
+
+# ** kwargs , arbitrary keyword arguments -  function receives a dictionary of arguments 
+
+def newFunction(**numbers):
+    print("The first number is" + numbers["one"]) # function accesses the dictionary of arguments
+    print("the second number is " + numbers["two"])
+
+newFunction(one = "first", two = "second")
+
