@@ -6,6 +6,7 @@
 # 2myvar, my-var, my var - All illegal variable names
 
 import typing
+import numpy as np
 
 a = 10
 b = 20
@@ -355,4 +356,21 @@ def newFunction(**numbers):
     print("the second number is " + numbers["two"])
 
 newFunction(one = "first", two = "second")
+
+# ARRAYS - need to import array library
+
+# elements of an array must be of the same data type
+myArray = array("i", [1,2,3,4]) # array restricted to integer data type
+
+# import NumPy library 
+
+arr = np.array([1,2,3,4]) # creating an array object (ndarray) using the array() function
+arr[0] # access elements using indexing as with python Lists
+
+# slicing
+# [1:4] - element 1 up to not including 4
+# [:4] - slice from first element to third
+# can define the step like [start:end:step] - default is 1
+
+
 
