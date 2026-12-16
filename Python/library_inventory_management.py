@@ -1,3 +1,5 @@
+# A script for creating and managing a library inventory - practices concepts around object oriented programming, lists and classes
+
 class Book:
     def __init__(self, title, author, availability) -> None: # initialise Book class with attributes
         self.title = title
